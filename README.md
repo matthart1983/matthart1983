@@ -15,7 +15,15 @@ Sydney, Australia · [NetWatch Labs](https://netwatchlabs.com) · [LinkedIn](htt
 
 ## Start with netwatch
 
-[**netwatch**](https://github.com/matthart1983/netwatch) brings network traffic, connections and process activity into one terminal. It is packaged in Homebrew, conda-forge, nixpkgs, the AUR and Scoop, and was [Terminal Trove's Tool of the Week](https://terminaltrove.com/blog/terminal-trove-april-2026-wrap-up/) in April 2026.
+[**netwatch**](https://github.com/matthart1983/netwatch) shows what your machine is doing on the network, and helps you work out why it's slow or broken. It ranks likely causes, suggests the next test and checks that the fix worked.
+
+It is packaged in Homebrew, conda-forge, nixpkgs, the AUR and Scoop, and was [Terminal Trove's Tool of the Week](https://terminaltrove.com/blog/terminal-trove-april-2026-wrap-up/) in April 2026.
+
+Once it's installed, replay a recorded incident with no capture needed:
+
+```bash
+netwatch --demo
+```
 
 <p align="center"><b><a href="https://github.com/matthart1983/netwatch#install">Install netwatch</a></b> · <a href="https://github.com/matthart1983/netwatch#run">Run and explore</a></p>
 

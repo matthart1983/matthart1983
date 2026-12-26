@@ -28,16 +28,16 @@ netwatch --demo
 <p align="center"><b><a href="https://github.com/matthart1983/netwatch#install">Install netwatch</a></b> · <a href="https://github.com/matthart1983/netwatch#run">Run and explore</a></p>
 
 <p align="center">
-  <a href="https://raw.githubusercontent.com/matthart1983/matthart1983/main/assets/netwatch.gif">
+  <a href="https://raw.githubusercontent.com/matthart1983/netwatch/main/docs/media/demo-tour.gif">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="assets/netwatch.gif">
       <source media="(prefers-color-scheme: light)" srcset="assets/netwatch-light.gif">
-      <img src="assets/netwatch-light.gif" width="800" alt="netwatch demo showing download and upload throughput, interface rates, hop latency and connections grouped by process.">
+      <img src="assets/netwatch-light.gif" width="800" alt="A tour of netwatch: the Dashboard, one program's traffic, a decoded packet, where each program sends data, totals, then Diagnose running a load test on a slow uplink, naming bufferbloat and suggesting a fix, the same moment on the Timeline, and the dense view.">
     </picture>
   </a>
 </p>
 
-<p align="center"><em>Demo traffic in the dense view: throughput above, interfaces and hop latency in the middle, connections below. Click to view at full size.</em></p>
+<p align="center"><em>A tour on a test connection with a deliberately slow upload, which netwatch finds with its own load test. Click to view at full size.</em></p>
 
 ## Choose a diagnostics tool
 
